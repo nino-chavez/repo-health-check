@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Repo Health Check audits GitHub settings drift that source-code search cannot see.">
+</p>
+
 # repo-health-check
 
 Audits GitHub repo settings for silent drift — the stuff `grep` can't surface
